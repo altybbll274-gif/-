@@ -1,1 +1,758 @@
-72981ddc8d3a9bb413c530938691b0b248cac0b5
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز البوش لجراحة وطب الأسنان | LBOSH DENTAL CENTER</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a0a0a;
+            --bg-surface: #141414;
+            --bg-card: #1b1a17;
+            --gold-bright: #fff0b8;
+            --gold-primary: #d4af37;
+            --gold-deep: #9c7615;
+            --text-white: #ffffff;
+            --text-muted: #b0b0b0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            overflow-x: hidden;
+        }
+
+        /* شريط التنقل العلوي */
+        header {
+            background: rgba(10, 10, 10, 0.92);
+            backdrop-filter: blur(12px);
+            padding: 12px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            text-decoration: none;
+        }
+
+        .nav-logo {
+            width: 62px;
+            height: 62px;
+            filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.5));
+            transition: transform 0.3s;
+        }
+
+        .brand:hover .nav-logo {
+            transform: scale(1.06);
+        }
+
+        .brand-title h1 {
+            font-size: 1.35rem;
+            color: var(--gold-primary);
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .brand-title span {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            letter-spacing: 2px;
+            font-weight: 700;
+            display: block;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            color: var(--text-white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.98rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--gold-primary);
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--gold-deep), var(--gold-primary));
+            color: #000 !important;
+            padding: 8px 22px;
+            border-radius: 25px;
+            font-weight: 700 !important;
+        }
+
+        /* الواجهة الرئيسية (Hero Section) */
+        .hero {
+            min-height: 100vh;
+            padding: 120px 6% 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at 50% 42%, #292313 0%, #0a0a0a 70%);
+            position: relative;
+        }
+
+        .hero-grid {
+            max-width: 1200px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .hero-text h2 {
+            font-size: 3.1rem;
+            font-weight: 900;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            background: linear-gradient(to left, var(--gold-bright), var(--gold-primary), #b88c21);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-text p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 35px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold-deep), var(--gold-primary), var(--gold-bright));
+            color: #000;
+            padding: 14px 36px;
+            border-radius: 30px;
+            font-weight: 800;
+            font-size: 1.05rem;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.35);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.55);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--gold-primary);
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            text-decoration: none;
+            border: 1.5px solid var(--gold-primary);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-outline:hover {
+            background: rgba(212, 175, 55, 0.12);
+        }
+
+        /* حاوية عرض الشعار المطابق للصورة */
+        .logo-wall-frame {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .logo-backlight {
+            width: 340px;
+            height: 340px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle, rgba(255, 232, 163, 0.35) 0%, rgba(212, 175, 55, 0.12) 55%, transparent 75%);
+            box-shadow: 0 0 70px rgba(243, 213, 128, 0.32);
+            position: relative;
+            transition: transform 0.4s ease;
+        }
+
+        .logo-backlight:hover {
+            transform: scale(1.03);
+        }
+
+        .logo-backlight svg, .logo-backlight img {
+            width: 310px;
+            height: 310px;
+            border-radius: 50%;
+            object-fit: cover;
+            filter: drop-shadow(0 12px 24px rgba(0,0,0,0.9));
+        }
+
+        /* زر اختيار صورة الشعار من الجهاز */
+        .upload-logo-btn {
+            margin-top: 18px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px dashed rgba(212, 175, 55, 0.5);
+            color: var(--text-muted);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .upload-logo-btn:hover {
+            color: var(--gold-primary);
+            border-color: var(--gold-primary);
+        }
+
+        /* شريط الإحصائيات */
+        .stats-bar {
+            background: var(--bg-surface);
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 35px 6%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.2rem;
+            color: var(--gold-primary);
+            font-weight: 900;
+        }
+
+        .stat-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* الأقسام العامة */
+        .section {
+            padding: 90px 6%;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-header span {
+            color: var(--gold-primary);
+            font-weight: 700;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.4rem;
+            margin-top: 5px;
+            color: var(--text-white);
+        }
+
+        /* شبكة الخدمات */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 28px;
+        }
+
+        .service-card {
+            background: linear-gradient(145deg, #191815, #111111);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            border-radius: 18px;
+            padding: 35px 28px;
+            transition: all 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold-primary);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.15);
+        }
+
+        .service-icon {
+            width: 55px;
+            height: 55px;
+            background: rgba(212, 175, 55, 0.12);
+            border: 1px solid var(--gold-primary);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            color: var(--gold-primary);
+        }
+
+        .service-card h3 {
+            font-size: 1.35rem;
+            color: var(--gold-bright);
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* قسم الحجز وسجل المواعيد */
+        .booking-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .booking-box, .appointments-list-box {
+            background: var(--bg-surface);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            border-radius: 20px;
+            padding: 35px;
+        }
+
+        .booking-box h3, .appointments-list-box h3 {
+            color: var(--gold-primary);
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            padding-bottom: 12px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            color: var(--gold-bright);
+            font-size: 0.95rem;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            background: #0c0c0c;
+            border: 1px solid #2c2c2c;
+            border-radius: 10px;
+            color: var(--text-white);
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold-primary);
+        }
+
+        .appointment-item {
+            background: #0d0d0d;
+            border-right: 4px solid var(--gold-primary);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .appointment-item h4 {
+            color: var(--text-white);
+            font-size: 1.05rem;
+        }
+
+        .appointment-item span {
+            display: block;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .badge-gold {
+            background: rgba(212, 175, 55, 0.18);
+            color: var(--gold-primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
+        /* التذييل وحقوق الملكية */
+        footer {
+            background: #050505;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 45px 6% 30px;
+            text-align: center;
+        }
+
+        .footer-brand {
+            color: var(--gold-primary);
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .footer-sub {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .copyright-bar {
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--gold-bright);
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid, .booking-wrapper { grid-template-columns: 1fr; text-align: center; }
+            .hero-buttons { justify-content: center; }
+            nav ul { display: none; }
+            .hero-text h2 { font-size: 2.2rem; }
+            .logo-backlight { width: 270px; height: 270px; }
+            .logo-backlight svg, .logo-backlight img { width: 250px; height: 250px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <a href="#home" class="brand">
+            <!-- شعار مصغر مطابق للصورة -->
+            <svg class="nav-logo" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="navGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fff2bd"/>
+                        <stop offset="50%" stop-color="#d4af37"/>
+                        <stop offset="100%" stop-color="#8a6510"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="200" cy="200" r="192" fill="#121212" stroke="url(#navGold)" stroke-width="8"/>
+                <circle cx="200" cy="200" r="176" fill="none" stroke="url(#navGold)" stroke-width="5" stroke-dasharray="250 22"/>
+                <g transform="translate(55, 118) scale(0.95)">
+                    <path d="M45 12 C18 12, 6 40, 14 75 C22 110, 18 158, 36 170 C50 178, 58 136, 75 136 C92 136, 100 178, 114 170 C132 158, 128 110, 136 75 C144 40, 132 12, 105 12 C90 12, 84 24, 75 24 C66 24, 60 12, 45 12 Z" fill="#f5f5f5" stroke="url(#navGold)" stroke-width="7"/>
+                    <path d="M10 72 Q75 125 140 55" fill="none" stroke="url(#navGold)" stroke-width="14" stroke-linecap="round"/>
+                    <path d="M22 122 Q75 78 128 122" fill="none" stroke="url(#navGold)" stroke-width="10" stroke-linecap="round"/>
+                </g>
+                <text x="195" y="198" fill="url(#navGold)" font-family="'Playfair Display', Georgia, serif" font-weight="900" font-size="56" letter-spacing="1">LBOSH</text>
+                <text x="198" y="236" fill="#e5c46b" font-family="Arial, sans-serif" font-weight="bold" font-size="18.5" letter-spacing="1.2">DENTAL CENTER</text>
+            </svg>
+            <div class="brand-title">
+                <h1>مركز البوش</h1>
+                <span>LBOSH DENTAL CENTER</span>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا الطبية</a></li>
+                <li><a href="#booking">المواعيد</a></li>
+                <li><a href="#booking" class="nav-cta">احجز الآن</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- الواجهة الرئيسية -->
+    <section id="home" class="hero">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <h2>مركز البوش لجراحة وطب الأسنان</h2>
+                <p>نجمع بين الفخامة الطبية وأحدث التقنيات الرقمية في زراعة وتجميل وجراحة الفم والأسنان، لنصنع لك ابتسامة طبيعية تدوم مدى الحياة.</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn-primary">احجز موعدك الآن</a>
+                    <a href="#services" class="btn-outline">استكشف خدماتنا</a>
+                </div>
+            </div>
+
+            <!-- الشعار المطابق تماماً للصورة مع إضاءة خلفية -->
+            <div class="logo-wall-frame">
+                <div class="logo-backlight" id="mainLogoContainer">
+                    <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- تدرج ذهبي معدني ثلاثي الأبعاد -->
+                            <linearGradient id="gold3D" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#fff6cc"/>
+                                <stop offset="30%" stop-color="#e8c564"/>
+                                <stop offset="65%" stop-color="#c99e2e"/>
+                                <stop offset="100%" stop-color="#7d590a"/>
+                            </linearGradient>
+                            <!-- تدرج السن الأبيض -->
+                            <linearGradient id="toothWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#ffffff"/>
+                                <stop offset="70%" stop-color="#eaeaea"/>
+                                <stop offset="100%" stop-color="#cccccc"/>
+                            </linearGradient>
+                            <!-- إضاءة خلفية داخلية -->
+                            <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feGaussianBlur stdDeviation="5" result="blur"/>
+                                <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                            </filter>
+                        </defs>
+
+                        <!-- القرص الدائري الأسود الفاخر -->
+                        <circle cx="250" cy="250" r="242" fill="#111111" stroke="#242016" stroke-width="4"/>
+                        
+                        <!-- الحلقة المضيئة الخارجية -->
+                        <circle cx="250" cy="250" r="234" fill="none" stroke="url(#gold3D)" stroke-width="5" filter="url(#goldGlow)"/>
+
+                        <!-- الحلقة الذهبية المتقطعة إلى 4 أقواس تماماً مثل الصورة -->
+                        <circle cx="250" cy="250" r="218" fill="none" stroke="url(#gold3D)" stroke-width="7" stroke-dasharray="322 20" transform="rotate(-45 250 250)"/>
+
+                        <!-- أيقونة السن الأبيض والشريط الذهبي الملتف -->
+                        <g transform="translate(52, 152) scale(1.12)">
+                            <!-- جسم السن -->
+                            <path d="M52 14 C22 14, 8 44, 17 82 C26 120, 21 172, 41 185 C56 194, 65 148, 84 148 C103 148, 112 194, 127 185 C147 172, 142 120, 151 82 C160 44, 146 14, 116 14 C100 14, 93 27, 84 27 C75 27, 68 14, 52 14 Z" 
+                                  fill="url(#toothWhite)" stroke="url(#gold3D)" stroke-width="7" stroke-linejoin="round"/>
+                            
+                            <!-- الشريط الذهبي العلوي الملتف حول السن -->
+                            <path d="M12 78 C45 125, 115 115, 154 55" fill="none" stroke="url(#gold3D)" stroke-width="15" stroke-linecap="round"/>
+                            
+                            <!-- الشريط الذهبي السفلي الملتف -->
+                            <path d="M24 136 C65 88, 115 95, 144 132" fill="none" stroke="url(#gold3D)" stroke-width="12" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- نص LBOSH بنفس الخط البارز -->
+                        <text x="236" y="248" fill="url(#gold3D)" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-weight="900" font-size="72" letter-spacing="1.5">LBOSH</text>
+                        
+                        <!-- نص DENTAL CENTER تحته -->
+                        <text x="239" y="294" fill="#e5c158" font-family="'Cairo', Arial, sans-serif" font-weight="800" font-size="24.5" letter-spacing="1.5">DENTAL CENTER</text>
+                    </svg>
+                </div>
+
+                <!-- زر اختياري لعرض صورة اللوقو المحفوظة على جهازك مباشرة -->
+                <input type="file" id="logoFileInput" accept="image/*" style="display: none;">
+                <button class="upload-logo-btn" onclick="document.getElementById('logoFileInput').click()">
+                    🖼️ عرض صورة الشعار المحفوظة من جهازك
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- شريط الإحصائيات -->
+    <div class="stats-bar">
+        <div class="stat-item">
+            <h3>+15</h3>
+            <p>عاماً من الخبرة الطبية</p>
+        </div>
+        <div class="stat-item">
+            <h3>+5000</h3>
+            <p>ابتسامة ناجحة ومشرقة</p>
+        </div>
+        <div class="stat-item">
+            <h3>100%</h3>
+            <p>تعقيم بمعايير عالمية</p>
+        </div>
+        <div class="stat-item">
+            <h3>24/7</h3>
+            <p>رعاية واستشارات طارئة</p>
+        </div>
+    </div>
+
+    <!-- قسم الخدمات الطبية -->
+    <section id="services" class="section">
+        <div class="section-header">
+            <span>تخصصاتنا الطبية</span>
+            <h2>خدمات مركز البوش المتكاملة</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🦷</div>
+                <h3>جراحة الفم والأسنان</h3>
+                <p>إجراء كافة العمليات الجراحية الدقيقة وخلع ضروس العقل المطمورة بأحدث تقنيات التخدير الموضعي بدون ألم.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔩</div>
+                <h3>زراعة الأسنان الفورية</h3>
+                <p>استعادة الأسنان المفقودة باستخدام أجود الغرسات السويسرية والألمانية بتقنية الزراعة الرقمية الموجهة.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">✨</div>
+                <h3>هوليود سمايل والتجميل</h3>
+                <p>تصميم الابتسامة الرقمي، عدسات الفينير واللومينير فائقة الرقة، وتبييض الأسنان بالليزر البارد.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">😁</div>
+                <h3>تقويم الأسنان الشفاف</h3>
+                <p>تصحيح اصطفاف الأسنان وإطباق الفكين باستخدام التقويم الشفاف غير المرئي والتقويم المعدني الحديث.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔬</div>
+                <h3>علاج الجذور بالميكروسكوب</h3>
+                <p>حشو وعلاج عصب الأسنان في جلسة واحدة بدقة متناهية لضمان الحفاظ على السن الطبيعي.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">👶</div>
+                <h3>طب أسنان الأطفال</h3>
+                <p>رعاية متخصصة وبيئة مريحة للأطفال مع جلسات الفلورايد الوقائية وحشو الأسنان التجميلي.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الحجز وإدارة المواعيد -->
+    <section id="booking" class="section">
+        <div class="section-header">
+            <span>احجز زيارتك</span>
+            <h2>نظام حجز المواعيد الإلكتروني</h2>
+        </div>
+        <div class="booking-wrapper">
+            <!-- نموذج الحجز -->
+            <div class="booking-box">
+                <h3>بيانات المريض</h3>
+                <form id="bookingForm" action="book.php" method="POST">
+                    <div class="form-group">
+                        <label>الاسم الكامل</label>
+                        <input type="text" name="patient_name" id="patientName" required placeholder="أدخل اسم المريض">
+                    </div>
+                    <div class="form-group">
+                        <label>رقم الهاتف / واتساب</label>
+                        <input type="tel" name="phone" id="patientPhone" required placeholder="09XXXXXXXX">
+                    </div>
+                    <div class="form-group">
+                        <label>القسم / الخدمة المطلوبة</label>
+                        <select name="service" id="serviceSelect">
+                            <option value="كشف واستشارة">كشف عام واستشارة</option>
+                            <option value="جراحة الفم والأسنان">جراحة الفم والأسنان</option>
+                            <option value="زراعة الأسنان">زراعة الأسنان</option>
+                            <option value="تجميل وهوليود سمايل">تجميل وهوليود سمايل</option>
+                            <option value="تقويم الأسنان">تقويم الأسنان</option>
+                            <option value="علاج العصب">علاج الجذور والعصب</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>تاريخ الموعد</label>
+                        <input type="date" name="appointment_date" id="appDate" required>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">تأكيد الحجز الآن</button>
+                </form>
+            </div>
+
+            <!-- قائمة المواعيد المحجوزة (تعمل مباشرة في المتصفح) -->
+            <div class="appointments-list-box">
+                <h3>المواعيد المسجلة حديثاً</h3>
+                <div id="appointmentsContainer">
+                    <!-- ستظهر الحجوزات هنا تلقائياً -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل وحقوق الملكية -->
+    <footer>
+        <div class="footer-brand">مركز البوش لجراحة وطب الأسنان</div>
+        <div class="footer-sub">LBOSH DENTAL CENTER — رعاية طبية فائقة وابتسامة تدوم</div>
+        <div class="copyright-bar">
+            جميع الحقوق محفوظة &copy; 2026 لدى المبرمج الطيب بلل الطيب
+        </div>
+    </footer>
+
+    <!-- الأكواد البرمجية للتفاعل -->
+    <script>
+        // 1. تحميل صورة الشعار تلقائياً إذا كانت موجودة باسم logo.jpg في نفس المجلد
+        const autoLogo = new Image();
+        autoLogo.src = 'logo.jpg';
+        autoLogo.onload = function() {
+            document.getElementById('mainLogoContainer').innerHTML = '<img src="logo.jpg" alt="LBOSH DENTAL CENTER">';
+        };
+
+        // 2. إتاحة رفع صورة الشعار من جهاز المستخدم وعرضها فوراً داخل الإطار المضيء
+        document.getElementById('logoFileInput').addEventListener('change', function(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    document.getElementById('mainLogoContainer').innerHTML = `<img src="${e.target.result}" alt="LBOSH DENTAL CENTER">`;
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // 3. نظام إدارة وحفظ المواعيد في المتصفح (LocalStorage)
+        const bookingForm = document.getElementById('bookingForm');
+        const appointmentsContainer = document.getElementById('appointmentsContainer');
+
+        function renderAppointments() {
+            const bookings = JSON.parse(localStorage.getItem('lbosh_bookings')) || [
+                { name: "أحمد محمد", phone: "0912345678", service: "زراعة الأسنان", date: "2026-11-25" }
+            ];
+            
+            appointmentsContainer.innerHTML = '';
+            bookings.forEach(item => {
+                appointmentsContainer.innerHTML += `
+                    <div class="appointment-item">
+                        <div>
+                            <h4>${item.name}</h4>
+                            <span>📅 ${item.date} | 📞 ${item.phone}</span>
+                        </div>
+                        <div class="badge-gold">${item.service}</div>
+                    </div>
+                `;
+            });
+        }
+
+        bookingForm.addEventListener('submit', function(e) {
+            // حفظ الموعد محلياً للعرض الفوري
+            const newBooking = {
+                name: document.getElementById('patientName').value,
+                phone: document.getElementById('patientPhone').value,
+                service: document.getElementById('serviceSelect').value,
+                date: document.getElementById('appDate').value
+            };
+
+            const bookings = JSON.parse(localStorage.getItem('lbosh_bookings')) || [];
+            bookings.unshift(newBooking);
+            localStorage.setItem('lbosh_bookings', JSON.stringify(bookings));
+
+            if (window.location.protocol === 'file:') {
+                e.preventDefault();
+                renderAppointments();
+                alert(`تم تأكيد حجزك بنجاح في مركز البوش للمريض: ${newBooking.name}`);
+                bookingForm.reset();
+            }
+        });
+
+        // عرض المواعيد عند فتح الصفحة
+        renderAppointments();
+    </script>
+</body>
+</html>
