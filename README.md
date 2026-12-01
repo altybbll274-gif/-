@@ -6,7 +6,7 @@
     <title> مدرسة الأمير بشير الشريف الثانوية بنات</title>
     <meta name="description" content="مدرسة الأمير بشير الشريف الثانوية بنات - مؤسسة تعليمية رائدة تهدف إلى تمكين الطالبات وتطوير قدراتهن الأكاديمية والشخصية.">
     
-    <!-- يمكنك إضافة Font Awesome للأيقونات -->
+    <!-- يمكنك إضافة Font Awesome للايقونات -->
     <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
     
     <style>
