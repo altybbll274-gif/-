@@ -709,7 +709,7 @@
                 <div class="program-icon">🎨</div>
                 <img src="https://placehold.co/600x400/1F2937/FFFFFF?text=الأنشطة+اللامنهجية" alt="الأنشطة اللامنهجية">
                 <h3>الأنشطة اللامنهجية</h3>
-                <p>مجموعة واسعة من الأنشطة الرياضية والفنية والثقافية لتطوير المهارات</p>
+                <p>مجموعة وأسعة من الأنشطة الرياضية والفنية والثقافية لتطوير المهارات</p>
                 <a href="#contact" class="btn btn-primary">اعرف المزيد</a>
             </div>
             <div class="program-card">
