@@ -673,7 +673,7 @@
 
     <section class="section" id="about">
         <h2 class="section-title">عن مدرستنا</h2>
-        <p class="section-subtitle">نلتزم بتقديم تعليم عالي الجودة لجميع الطالبات</p>
+        <p class="section-subtitle"> نلتزم بتقديم تعليم عالي الجودة لجميع الطالبات</p>
         <div class="about-grid">
             <div class="about-image">
                 <img src="https://placehold.co/600x400/1F2937/FFFFFF?text=صورة+المدرسة" alt="عن المدرسة">
